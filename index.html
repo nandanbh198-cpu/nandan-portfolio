@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Nandan - Electronics and Communication Engineering student aspiring to become an Embedded Systems Engineer. Explore my robotics, ESP32 and IoT projects.">
+
+    <meta name="theme-color" content="#0b1120">
+
+    <title>Nandan | Embedded Systems Engineer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<!-- Navigation -->
+<header class="header">
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            Nandan<span>.</span>
+        </a>
+
+        <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>Nandan</h1>
+
+            <h3 class="typing-text">
+                <span id="typing"></span>
+            </h3>
+
+            <h2>Electronics & Communication Engineer</h2>
+
+            <p class="description">
+                Aspiring Embedded Systems Engineer passionate about
+                microcontrollers, electronics, robotics and IoT.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore My Projects
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpeg"
+                 alt="Nandan Profile Photo">
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <p>
+                I am a fourth-year Electronics and Communication
+                Engineering student with a strong interest in
+                Embedded Systems, IoT and Robotics.
+            </p>
+
+            <p>
+                I enjoy working with microcontrollers, sensors,
+                electronic circuits and wireless communication.
+                I have hands-on experience building projects using
+                ESP32 and Arduino platforms.
+            </p>
+
+            <p>
+                My goal is to develop practical engineering solutions
+                and continuously improve my technical skills while
+                pursuing an internship in Embedded Systems.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>C</p>
+                <p>Embedded C</p>
+                <p>Basic Python</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Microcontrollers</h3>
+                <p>ESP32</p>
+                <p>Arduino</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Electronics</h3>
+                <p>Digital Electronics</p>
+                <p>Analog Electronics</p>
+                <p>Sensors & Interfacing</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Communication</h3>
+                <p>UART</p>
+                <p>I2C</p>
+                <p>SPI</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools & Platforms</h3>
+                <p>Arduino IDE</p>
+                <p>VS Code</p>
+                <p>Git & GitHub</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Domains</h3>
+                <p>Embedded Systems</p>
+                <p>IoT</p>
+                <p>Robotics</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- Project 1 -->
+            <div class="project-card">
+
+                <img src="images/robotic-arm.jpeg"
+                     alt="Wireless Robotic Arm"
+                     class="project-image">
+
+                <div class="project-info">
+
+                    <h3>Wireless Robotic Arm</h3>
+
+                    <p>
+                        Developed a 4-DOF robotic arm using ESP32,
+                        MG996R servo motors and nRF24L01 wireless
+                        communication. Implemented joystick control,
+                        motion recording and playback using an SD card.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>ESP32</span>
+                        <span>nRF24L01</span>
+                        <span>PCA9685</span>
+                        <span>Arduino IDE</span>
+                    </div>
+
+                    <a href="https://github.com/nandanbh198-cpu/wireless-robotic-arm"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Source Code →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+            <div class="project-card">
+
+                <img src="images/weather.jpeg"
+                     alt="IoT Weather Monitoring System"
+                     class="project-image">
+
+                <div class="project-info">
+
+                    <h3>IoT Weather Monitoring System</h3>
+
+                    <p>
+                        Developed an IoT-based weather monitoring
+                        system using DHT11 and BMP180 sensors
+                        to measure environmental parameters.
+                    </p>
+
+                    <div class="tech-stack">
+                        <span>ESP32</span>
+                        <span>DHT11</span>
+                        <span>BMP180</span>
+                        <span>IoT</span>
+                    </div>
+
+                    <a href="https://github.com/nandanbh198-cpu/IoT-Weather-Monitoring-and-Remote-Motor-Control"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Source Code →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-card">
+
+            <h3>Bachelor of Engineering (B.E.)</h3>
+
+            <h4>Electronics and Communication Engineering</h4>
+
+            <p>Kalpataru Institute of Technology, Tiptur</p>
+
+            <p>Currently in 4th Year</p>
+
+            <p>Expected Graduation: 2027</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section">
+
+        <h2 class="section-title">Achievements & Certifications</h2>
+
+        <div class="achievement-container">
+
+            <div class="achievement-card">
+
+                <h3>Electronics Hackathon</h3>
+
+                <p>
+                    Participated in an Electronics Hackathon
+                    organized at Dayanand Sagar Academy of
+                    Technology and Management.
+                </p>
+
+                <span class="achievement-tag">
+                    Participation Certificate
+                </span>
+
+                <a href="certificates/electronics-hackathon.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="certificate-link">
+                    View Certificate →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="contact-description">
+            I am looking for internship opportunities in
+            Embedded Systems, IoT and Electronics.
+            Feel free to contact me.
+        </p>
+
+        <div class="contact-details">
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:nandanbh198@gmail.com">
+                    nandanbh198@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/nandanbh198-cpu"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View GitHub Profile
+                </a>
+            </p>
+
+            <p>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/nandan-bh-7786"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View LinkedIn Profile
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>© 2026 Nandan. All Rights Reserved.</p>
+
+        <p>
+            Designed & Developed by Nandan |
+            Embedded Systems & IoT
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
